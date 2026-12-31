@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.zuhaib.frostleaf",
+        "sha256_cert_fingerprints": ["35:8E:F8:81:4A:D5:AD:4D:00:82:28:71:EF:B9:51:1A:8E:70:CF:B4:93:95:97:81:AF:E4:B7:9F:30:E2:85:17"]
+      }
+    }]
